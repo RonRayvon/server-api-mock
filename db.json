@@ -1,0 +1,108 @@
+{
+    "users": [
+      { "id": 1, "name": "Tom", "age": 25 },
+      { "id": 2, "name": "Jerry", "age": 30 }
+    ],
+    "posts": [
+      { "id": 1, "title": "Mock API Guide", "authorId": 1 },
+      { "id": 2, "title": "Learn json-server", "authorId": 2 }
+    ],
+    "suanli": {
+        "code": 0,
+        "msg": "SUCCESS",
+        "data": [
+            {
+                "id": 100001,
+                "productType": 2,
+                "productPackage": 0,
+                "unit": "粒",
+                "totalQuantity": 8,
+                "quantity": 8,
+                "giftQuantity": 0,
+                "pricingCurrency": "￥",
+                "originalPrice": "8",
+                "sellingPrice": "8",
+                "tag": "",
+                "channelProductId": null
+            },
+            {
+                "id": 100002,
+                "productType": 2,
+                "productPackage": 0,
+                "unit": "粒",
+                "totalQuantity": 48,
+                "quantity": 45,
+                "giftQuantity": 3,
+                "pricingCurrency": "￥",
+                "originalPrice": "45",
+                "sellingPrice": "45",
+                "tag": "",
+                "channelProductId": null
+            },
+            {
+                "id": 100003,
+                "productType": 2,
+                "productPackage": 0,
+                "unit": "粒",
+                "totalQuantity": 88,
+                "quantity": 79,
+                "giftQuantity": 9,
+                "pricingCurrency": "￥",
+                "originalPrice": "79",
+                "sellingPrice": "79",
+                "tag": "推荐",
+                "channelProductId": null
+            },
+            {
+                "id": 100004,
+                "productType": 2,
+                "productPackage": 0,
+                "unit": "粒",
+                "totalQuantity": 188,
+                "quantity": 149,
+                "giftQuantity": 39,
+                "pricingCurrency": "￥",
+                "originalPrice": "149",
+                "sellingPrice": "149",
+                "tag": "推荐",
+                "channelProductId": null
+            },
+            {
+                "id": 100005,
+                "productType": 2,
+                "productPackage": 0,
+                "unit": "粒",
+                "totalQuantity": 988,
+                "quantity": 799,
+                "giftQuantity": 189,
+                "pricingCurrency": "￥",
+                "originalPrice": "799",
+                "sellingPrice": "799",
+                "tag": "",
+                "channelProductId": null
+            },
+            {
+                "id": 100006,
+                "productType": 2,
+                "productPackage": 0,
+                "unit": "粒",
+                "totalQuantity": 2888,
+                "quantity": 1599,
+                "giftQuantity": 1289,
+                "pricingCurrency": "￥",
+                "originalPrice": "1599",
+                "sellingPrice": "1599",
+                "tag": "",
+                "channelProductId": null
+            }
+        ],
+        "requestId": ""
+    },
+    "suanli_error": {
+        "code": 2,
+        "msg": "用户未登录",
+        "data": null,
+        "requestId": ""
+    }
+  }
+  
